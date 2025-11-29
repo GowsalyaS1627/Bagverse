@@ -1,0 +1,233 @@
+/* Import Google Font for a modern look (Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* --- 1. KEYFRAMES FOR ANIMATION --- */
+@keyframes fadeInSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(5deg); }
+    75% { transform: rotate(-5deg); }
+}
+
+/* --- 2. COLOR PALETTE & VARIABLES (Soft Pink & Beige) --- */
+:root {
+    --primary-color: #E9967A; /* Soft Salmon/Dusty Pink - Primary Accent */
+    --secondary-color: #B5A69B; /* Mild Taupe/Beige - Secondary Accent */
+    --text-dark: #333333;
+    --text-light: #666666; 
+    --background-light: #FFFBF5; /* Very light Cream background */
+    --background-stripe: #F9F4F0; /* Mild Pinkish-Beige stripe color for rows */
+    --border-color: #E0E0E0;
+    --spacing-large: 40px;
+    --spacing-medium: 20px;
+}
+
+/* --- 3. GLOBAL & BASE STYLES --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-light);
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+/* Header/Navbar Styling */
+.navbar {
+    padding: var(--spacing-medium) 8%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); 
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--primary-color); 
+    text-decoration: none;
+}
+
+/* --- 4. LAYOUT & ANIMATION APPLICATION --- */
+.contact-content {
+    padding: 80px 8%; 
+    max-width: 1200px;
+    margin: 0 auto;
+    animation: fadeInSlideUp 1s ease-out forwards; 
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 2fr; 
+    gap: var(--spacing-large);
+    margin-top: var(--spacing-large);
+    opacity: 0; 
+    animation: fadeInSlideUp 1.2s ease-out forwards;
+    animation-delay: 0.3s; 
+}
+
+/* --- 5. TYPOGRAPHY & HEADINGS --- */
+.main-heading {
+    font-size: 3.5em;
+    font-weight: 700;
+    color: var(--text-dark); 
+    margin-bottom: 5px;
+}
+
+.focus-text {
+    font-size: 1.2em;
+    color: var(--text-light);
+    margin-bottom: var(--spacing-large);
+    display: block;
+}
+
+.section-heading {
+    font-size: 1.6em;
+    font-weight: 600;
+    color: var(--primary-color); 
+    margin-top: 0;
+    margin-bottom: var(--spacing-medium);
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--border-color);
+    display: inline-block;
+}
+
+/* --- 6. DETAILS & STRIPED ROW STYLES --- */
+
+.contact-section {
+    padding: 0; 
+    background-color: #ffffff; 
+    border-radius: 8px;
+    overflow: hidden; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); 
+}
+
+.detail-row {
+    display: flex;
+    align-items: center;
+    padding: var(--spacing-medium);
+    border-bottom: 1px solid var(--border-color);
+    background-color: #ffffff; 
+    transition: background-color 0.3s ease; 
+}
+
+/* Mild Stripe Effect */
+.detail-row:nth-child(even) {
+    background-color: var(--background-stripe);
+}
+
+/* Icon Container */
+.icon-container {
+    min-width: 40px; 
+    height: 40px;
+    background-color: var(--primary-color); 
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white; 
+    font-size: 1.2em;
+    margin-right: 15px;
+}
+
+/* Icon Wiggle on Hover */
+.detail-row:hover .icon-container {
+    animation: wiggle 0.4s ease-in-out; 
+}
+
+.detail-label {
+    font-weight: 600;
+    color: var(--text-light);
+    font-size: 0.85em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.detail-value {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+
+/* --- 7. FORM STYLING --- */
+.contact-form {
+    padding: var(--spacing-large);
+    background-color: #ffffff; 
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); 
+}
+
+.form-group {
+    margin-bottom: var(--spacing-medium);
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: var(--text-dark);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    box-sizing: border-box; 
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.submit-btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.15s;
+}
+
+.submit-btn:hover {
+    background-color: #DDA0DD; 
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.submit-btn:active {
+    transform: translateY(1px); 
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+/* --- 8. RESPONSIVE ADJUSTMENTS --- */
+@media (max-width: 992px) {
+    .contact-layout {
+        grid-template-columns: 1fr; 
+    }
+    .contact-content {
+        padding: 40px 5%;
+    }
+}

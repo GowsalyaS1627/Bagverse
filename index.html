@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BagVerse Home Page</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/css/animations.css" />
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FF6F61",
+                        "background-light": "#f8f8f6",
+                        "background-dark": "#221d10",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#2a2416",
+                        "text-light": "#181611",
+                        "text-dark": "#f8f8f6",
+                        "subtle-light": "#f4f3f0",
+                        "subtle-dark": "#3a3426",
+                        "border-light": "#e5e3de",
+                        "border-dark": "#4a4436",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="flex items-center justify-between whitespace-nowrap border-b border-solid border-border-light dark:border-border-dark px-4 sm:px-8 lg:px-10 py-3 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M39.475 21.6262C40.358 21.4363 40.6863 21.5589 40.7581 21.5934C40.7876 21.655 40.8547 21.857 40.8082 22.3336C40.7408 23.0255 40.4502 24.0046 39.8572 25.2301C38.6799 27.6631 36.5085 30.6631 33.5858 33.5858C30.6631 36.5085 27.6632 38.6799 25.2301 39.8572C24.0046 40.4502 23.0255 40.7407 22.3336 40.8082C21.8571 40.8547 21.6551 40.7875 21.5934 40.7581C21.5589 40.6863 21.4363 40.358 21.6262 39.475C21.8562 38.4054 22.4689 36.9657 23.5038 35.2817C24.7575 33.2417 26.5497 30.9744 28.7621 28.762C30.9744 26.5497 33.2417 24.7574 35.2817 23.5037C36.9657 22.4689 38.4054 21.8562 39.475 21.6262ZM4.41189 29.2403L18.7597 43.5881C19.8813 44.7097 21.4027 44.9179 22.7217 44.7893C24.0585 44.659 25.5148 44.1631 26.9723 43.4579C29.9052 42.0387 33.2618 39.5667 36.4142 36.4142C39.5667 33.2618 42.0387 29.9052 43.4579 26.9723C44.1631 25.5148 44.659 24.0585 44.7893 22.7217C44.9179 21.4027 44.7097 19.8813 43.5881 18.7597L29.2403 4.41187C27.8527 3.02428 25.8765 3.02573 24.2861 3.36776C22.6081 3.72863 20.7334 4.58419 18.8396 5.74801C16.4978 7.18716 13.9881 9.18353 11.5858 11.5858C9.18354 13.988 7.18717 16.4978 5.74802 18.8396C4.58421 20.7334 3.72865 22.6081 3.36778 24.2861C3.02574 25.8765 3.02429 27.8527 4.41189 29.2403Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">BagVerse</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors" href="product page.html">Shop</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors" href="about.html">About</a>
+<a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary transition-colors" href="contact.html">Contact</a>
+</nav>
+<div class="flex items-center gap-2">
+<a href="product page.html" class="flex max-w-[480px] items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-subtle-light dark:bg-subtle-dark text-text-light dark:text-text-dark hover:bg-border-light dark:hover:bg-border-dark transition-colors">
+    <span class="material-symbols-outlined">search</span>
+</a>
+<a href="login.html" class="flex max-w-[480px] items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-subtle-light dark:bg-subtle-dark text-text-light dark:text-text-dark hover:bg-border-light dark:hover:bg-border-dark transition-colors">
+    <span class="material-symbols-outlined">person</span>
+</a>
+<a href="cartpage.html" class="flex max-w-[480px] items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-subtle-light dark:bg-subtle-dark text-text-light dark:text-text-dark hover:bg-border-light dark:hover:bg-border-dark transition-colors">
+    <span class="material-symbols-outlined">shopping_bag</span>
+</a>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<div class="px-4 sm:px-8 lg:px-10 py-5 max-w-7xl mx-auto flex flex-col gap-12 sm:gap-16 lg:gap-24">
+<!-- HeroSection -->
+<section class="@container">
+<div class="@[480px]:p-0">
+<div class="flex min-h-[480px] lg:min-h-[600px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-lg items-start justify-end px-6 pb-10 sm:px-10 lg:px-16 lg:pb-16 animate" data-anim-delay="0" data-alt="A stylish woman carrying a premium brown leather handbag in an urban setting." style='background-image: linear-gradient(rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.4) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuC1emB97jr8A7q3dS2j8gg3NC7ICAvvXyw9fmpe3vaZ4tPBPkcuCcylHMqGb2V11dOzlKwOUP6KPNs2hWkPBmJweknciSWNyO7dDQBff5VnlevAzR17AoU3ThDHM2L6nMt_SGeVfemX95EsEr6HsFLiBfhqJ0dgQOqPeV-YMj46wotzeT7zmooz1e0BMKllBEp5wvrGQch_GZmGg2p2rrKUmKrCuz6Mw0qS_GtETwiBpDD-rtNJU9j-Gz0SkHZdBIhUUYZh5p-XzkgU");'>
+<div class="flex flex-col gap-2 text-left max-w-lg">
+<h1 class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-5xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">Elegance in Every Stitch</h1>
+<h2 class="text-white text-sm font-normal leading-normal @[480px]:text-base @[480px]:font-normal @[480px]:leading-normal">Discover our collection of premium bags, crafted for the modern individual.</h2>
+</div>
+<a href="product page.html" class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 @[480px]:h-12 @[480px]:px-5 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] @[480px]:text-base @[480px]:font-bold @[480px]:leading-normal @[480px]:tracking-[0.015em] hover:brightness-110 transition-all">
+    <span class="truncate">Shop Now</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Shop by Category Section -->
+<section>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-4 pt-5">Shop by Category</h2>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+<div class="relative group overflow-hidden rounded-lg bg-cover bg-center flex flex-col justify-end p-4 aspect-w-3 aspect-h-4" data-alt="A collection of stylish leather handbags." style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUE29A1PvHjwL9-SF8oKOdlWE42xMwfmjcUTq8_wSfBrgn9comkGS4ePow_3xiM98jo2p9kMovBd5ibUNWKvt8E94Yyz0846FZrRyoaQmCceUeKoHNOZyRak_RFxPDa6jqF4plTrsGULODPQUn01TRDXv5fr8LGT7GUHgLpWaLsjWNEwhGk5NJl_5eeBvsRi25-CKAcLn7u1yv5DAvbyIBEsjnn4pieQl2rqNzuWEJM1uIKXLxnMjnhYVDpRer32xRzMj9kbMCTyT1");'>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+<p class="relative text-white text-base font-bold leading-tight line-clamp-3">Handbags</p>
+</div>
+<div class="relative group overflow-hidden rounded-lg bg-cover bg-center flex flex-col justify-end p-4 aspect-w-3 aspect-h-4" data-alt="A modern, minimalist backpack." style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBqBSiEAfSBpzxCfJtKdHZ8E2OwA2_PEYpB8qLjTLfcp-VBfskKe_mFppT2a68KaOTlXBWVPLY767ALm8LYz01PON_aLLlnINz_hJF8uRX0YiiI4m-RTB5mgbn9eWYNv0-GvB-IfwOBm4BvRDwbPzxNDVAWHAucBXfK04Y-qFObChNvR_8kGlC1ANiWd9o0dGGrAnoI6SblZca3ePQ0iAkl9eEd02jWY_dVBfj-tO0q8tgxaF1yHbEF4BV3NLE5SFWUxPPQui-L7JOP");'>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+<p class="relative text-white text-base font-bold leading-tight line-clamp-3">Backpacks</p>
+</div>
+<div class="relative group overflow-hidden rounded-lg bg-cover bg-center flex flex-col justify-end p-4 aspect-w-3 aspect-h-4" data-alt="A professional and sleek laptop bag." style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDSphmZnJja_srDiy6BwI4RU0Z78CuETE5UvzHsfpPbIImu0YjlKls1zw8fiwz2n5BClr03gGVOEaF4mx_rCuP8t1nGKxMtLB-5MikXgHNY87vRzZ9E3_MtTrie_diAul9o8WLWs1REKHEF7GS-hL0j858q_BjVINoC6Xa126fOb8uD8S4uFUCJsZCS4CKYNxF4cdRHV20pWALJ2X7j-rvuaig5T6etpmJZWFIQJqsu28fq3-jEpbQaZ-WkfjDsJxccadcp-HJQztL7");'>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+<p class="relative text-white text-base font-bold leading-tight line-clamp-3">Laptop Bags</p>
+</div>
+<div class="relative group overflow-hidden rounded-lg bg-cover bg-center flex flex-col justify-end p-4 aspect-w-3 aspect-h-4" data-alt="A compact and trendy sling bag." style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuA1QVpfLtswLyJktg0T4Z4J18RH2bXp8Q_wRDafmeuBDm527G-Tu65lNajGCACT_k6Izwh9w13Oe402KOABSjvpuIQudajdE_Eq77iIBoLdn-dg4hVe2Cdho3tyHN-kkfrCfxRw3LmHqnBbl6S7WE2mRgLHrWTDnAovwgo6MQ8vXLqdV9qdrbutsN4-jZybbirdEe1c8rDDHQ5R6_oSQWTSMT7y1Lv0hn6WNldVzgj3droL66qcb9sYKk3KHW_nJNkAzsRJJtUcuOps");'>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/20 transition-colors"></div>
+<p class="relative text-white text-base font-bold leading-tight line-clamp-3">Sling Bags</p>
+</div>
+</div>
+</section>
+<!-- Trending Products Section -->
+<section>
+<h2 class="text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-4 pt-5">Trending Products</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Product Card 1 -->
+<div class="group flex flex-col gap-3 animate animate-scale" data-anim-delay="60">
+<div class="relative overflow-hidden rounded-lg bg-subtle-light dark:bg-subtle-dark aspect-w-1 aspect-h-1">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Classic brown leather tote bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_fNYsHgWSEC6Srvr_lsBkNLl7HuxL46tb3E2GRM9nf_6UwWYEFc2QM31_acquXIuPJ6FZTjAWyWulzmKCbmfxlUM4-eO9ghlZC4J32wajSK726oB_lxibrYo6zUpvOcbOJAKpyn7LRV8io72S6c9rI4yd4rmubr422-MgvuaM9P204Y4Js9w4O9OyIvgpUqPGaUi5cYe75GTIe5e18CdcKtaoSq-4GccF1b28rOzKixcd3vDIe7xGAQLQnQ1fE3wuux1v1n_dt9zO"/>
+<button type="button" class="add-to-cart absolute bottom-4 right-4 flex items-center justify-center h-10 w-10 bg-primary text-white rounded-full shadow-md opacity-100 transition-opacity" data-id="classic-tote" data-name="The Classic Tote" data-price="189" data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuD_fNYsHgWSEC6Srvr_lsBkNLl7HuxL46tb3E2GRM9nf_6UwWYEFc2QM31_acquXIuPJ6FZTjAWyWulzmKCbmfxlUM4-eO9ghlZC4J32wajSK726oB_lxibrYo6zUpvOcbOJAKpyn7LRV8io72S6c9rI4yd4rmubr422-MgvuaM9P204Y4Js9w4O9OyIvgpUqPGaUi5cYe75GTIe5e18CdcKtaoSq-4GccF1b28rOzKixcd3vDIe7xGAQLQnQ1fE3wuux1v1n_dt9zO">
+    <span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col items-start gap-1">
+<h3 class="text-base font-semibold">The Classic Tote</h3>
+<p class="text-sm font-medium text-primary">₹350.00</p>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="group flex flex-col gap-3 animate animate-scale" data-anim-delay="120">
+<div class="relative overflow-hidden rounded-lg bg-subtle-light dark:bg-subtle-dark aspect-w-1 aspect-h-1">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Minimalist black backpack" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZzK3vxb_Yta67XixbPJVc45PdSiN4me3GQFElUy1Qd0VFqKiy4us-zW4jAnl2AohLOoz4RVQNuA1TMNrUIgZSN0snvJZ-oyJMUL_mkh-auGbuJVW57GHz5Wj67hVkyoy4Qh4xgqUpEL2y5FIhA1Eb1kCogclUK3fghhH3f4Gds1M1ylSeMrpv8GChyJxmv3pMu5lAPellnXxRMLgssgn8_Wx4rzcQUXAkOngmjkxABkpRKzyYPsYKgStKfgji6UzkxPu1ylMIKsmH"/>
+<button type="button" class="add-to-cart absolute bottom-4 right-4 flex items-center justify-center h-10 w-10 bg-primary text-white rounded-full shadow-md opacity-100 transition-opacity" data-id="urban-explorer" data-name="Urban Explorer Backpack" data-price="220" data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuDZzK3vxb_Yta67XixbPJVc45PdSiN4me3GQFElUy1Qd0VFqKiy4us-zW4jAnl2AohLOoz4RVQNuA1TMNrUIgZSN0snvJZ-oyJMUL_mkh-auGbuJVW57GHz5Wj67hVkyoy4Qh4xgqUpEL2y5FIhA1Eb1kCogclUK3fghhH3f4Gds1M1ylSeMrpv8GChyJxmv3pMu5lAPellnXxRMLgssgn8_Wx4rzcQUXAkOngmjkxABkpRKzyYPsYKgStKfgji6UzkxPu1ylMIKsmH">
+    <span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col items-start gap-1">
+<h3 class="text-base font-semibold">Urban Explorer Backpack</h3>
+<p class="text-sm font-medium text-primary">₹599.00</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group flex flex-col gap-3 animate animate-scale" data-anim-delay="180">
+<div class="relative overflow-hidden rounded-lg bg-subtle-light dark:bg-subtle-dark aspect-w-1 aspect-h-1">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Chic white crossbody bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIYMvzlx6Aut1fxQiq3ZUh9aqHhPtL4FeEaC4yTnqj4iDNzpDapz4F_bhpqmU5LP2Tw8fMpFlJ_bnhfqC2KzDKHmsAmkp2WvNHInf4RKr1r548xSXyj9HyTUYMoWyCdROdIMiQX0YMJwvjvRJSL5JKQ0VOY25mb2H4FKhXRe4ZmEsCtTNh3HAgx4sNpBNzUvmy1jZCYY6oPwjmNbEZBLm7e4OzsDhlArzM9V8DiDC2IhLg0cnP-5kWoH28plISPzS5q5odOreGGkNf"/>
+<button type="button" class="add-to-cart absolute bottom-4 right-4 flex items-center justify-center h-10 w-10 bg-primary text-white rounded-full shadow-md opacity-100 transition-opacity" data-id="audrey-crossbody" data-name="The Audrey Crossbody" data-price="155" data-image="https://lh3.googleusercontent.com/aida-public/AB6AXuBIYMvzlx6Aut1fxQiq3ZUh9aqHhPtL4FeEaC4yTnqj4iDNzpDapz4F_bhpqmU5LP2Tw8fMpFlJ_bnhfqC2KzDKHmsAmkp2WvNHInf4RKr1r548xSXyj9HyTUYMoWyCdROdIMiQX0YMJwvjvRJSL5JKQ0VOY25mb2H4FKhXRe4ZmEsCtTNh3HAgx4sNpBNzUvmy1jZCYY6oPwjmNbEZBLm7e4OzsDhlArzM9V8DiDC2IhLg0cnP-5kWoH28plISPzS5q5odOreGGkNf">
+    <span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+<div class="flex flex-col items-start gap-1">
+<h3 class="text-base font-semibold">The Audrey Crossbody</h3>
+<p class="text-sm font-medium text-primary">₹399.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Offer Banner -->
+<section class="bg-primary/20 dark:bg-primary/10 rounded-lg p-8 sm:p-12 lg:p-16 flex flex-col md:flex-row items-center justify-between gap-8 animate" data-anim-delay="240">
+<div class="text-center md:text-left">
+<h2 class="text-2xl sm:text-3xl font-bold text-text-light dark:text-text-dark">20% OFF New Arrivals</h2>
+<p class="text-text-light/80 dark:text-text-dark/80 mt-2">Discover the latest additions to our collection and enjoy a special discount.</p>
+</div>
+<button class="flex-shrink-0 min-w-[120px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 bg-primary text-text-light text-base font-bold tracking-[0.015em] hover:brightness-110 transition-all">
+<span class="truncate">Shop New</span>
+</button>
+</section>
+<!-- Customer Reviews -->
+<section>
+<h2 class="text-center text-text-light dark:text-text-dark text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-8 pt-5">What Our Customers Say</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Review Card 1 -->
+<div class="bg-surface-light dark:bg-surface-dark p-6 rounded-lg border border-border-light dark:border-border-dark flex flex-col items-center text-center">
+<div class="text-primary mb-2">
+    <span class="font-semibold">★★★★★</span>
+</div>
+<p class="text-text-light/90 dark:text-text-dark/90 text-sm mb-4">"Absolutely in love with the quality and design. It's the perfect everyday bag!"</p>
+<span class="font-bold text-sm">- Jessica M.</span>
+</div>
+<!-- Review Card 2 -->
+<div class="bg-surface-light dark:bg-surface-dark p-6 rounded-lg border border-border-light dark:border-border-dark flex flex-col items-center text-center">
+<div class="text-primary mb-2">
+    <span class="font-semibold">★★★★☆</span>
+</div>
+<p class="text-text-light/90 dark:text-text-dark/90 text-sm mb-4">"The craftsmanship is top-notch. I get compliments on my backpack all the time."</p>
+<span class="font-bold text-sm">- David L.</span>
+</div>
+<!-- Review Card 3 -->
+<div class="bg-surface-light dark:bg-surface-dark p-6 rounded-lg border border-border-light dark:border-border-dark flex flex-col items-center text-center">
+<div class="text-primary mb-2">
+    <span class="font-semibold">★★★★★</span>
+</div>
+<p class="text-text-light/90 dark:text-text-dark/90 text-sm mb-4">"Fast shipping and beautiful packaging. The unboxing experience was a delight."</p>
+<span class="font-bold text-sm">- Sarah K.</span>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-subtle-light dark:bg-subtle-dark border-t border-border-light dark:border-border-dark mt-16">
+<div class="max-w-7xl mx-auto px-4 sm:px-8 lg:px-10 py-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- About & Contact -->
+<div class="col-span-1 md:col-span-2">
+<h3 class="text-lg font-bold">BagVerse</h3>
+<p class="mt-2 text-sm text-text-light/80 dark:text-text-dark/80 max-w-sm">Crafting timeless elegance for the modern journey. Our bags are designed with passion, precision, and the finest materials.</p>
+<div class="mt-4 space-y-2 text-sm">
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-base">location_on</span>123 Style Avenue, Fashion City, 90210</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-base">call</span>+91 98765 43210</p>
+<p class="flex items-center gap-2"><span class="material-symbols-outlined text-base">mail</span>contact@bagverse.com</p>
+</div>
+</div>
+<!-- Quick Links -->
+<div>
+<h4 class="font-semibold">Quick Links</h4>
+<ul class="mt-4 space-y-2 text-sm">
+<li><a class="hover:text-primary transition-colors" href="product page.html">Shop All</a></li>
+<li><a class="hover:text-primary transition-colors" href="about.html">About Us</a></li>
+<li><a class="hover:text-primary transition-colors" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<!-- Newsletter -->
+<div>
+<h4 class="font-semibold">Join Our Newsletter</h4>
+<p class="mt-2 text-sm text-text-light/80 dark:text-text-dark/80">Get exclusive offers and style inspiration.</p>
+<form class="mt-4 flex">
+<input class="w-full rounded-l-lg border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark focus:ring-primary focus:border-primary text-sm" placeholder="Your email" type="email"/>
+<button class="bg-primary text-text-light px-3 rounded-r-lg hover:brightness-110 transition-all" type="submit">
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</button>
+</form>
+</div>
+</div>
+<div class="mt-8 border-t border-border-light dark:border-border-dark pt-6 text-center text-sm text-text-light/60 dark:text-text-dark/60">
+<p>© 2024 BagVerse. All Rights Reserved.</p>
+</div>
+</div>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/scroll-animations.js"></script>
+    <script src="assets/js/site-buttons.js"></script>
+    <script src="assets/js/offer-popup.js"></script>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,47 @@
+/* Generic, lightweight animation utilities */
+
+:root{
+  --anim-duration: 600ms;
+  --anim-easing: cubic-bezier(.22,.9,.26,1);
+}
+
+/* Basic fade-in-up animation for elements
+   Usage: add `animate` class to an element.
+   Optional: set data-anim-delay="100" (ms) for staggered delays.
+ */
+.animate {
+  opacity: 0;
+  transform: translateY(12px);
+  transition-property: opacity, transform;
+  transition-duration: var(--anim-duration);
+  transition-timing-function: var(--anim-easing);
+  will-change: opacity, transform;
+}
+
+/* An element in view gets animated to final state */
+.animate.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Some helper variations */
+.animate-fade { transform: none; }
+.animate-fade.in-view { opacity: 1; }
+
+/* Slight scale in for images / cards */
+.animate-scale { opacity: 0; transform: scale(.985) translateY(10px); }
+.animate-scale.in-view { opacity: 1; transform: scale(1) translateY(0); }
+
+/* Slide in from left / right */
+.animate-left { opacity: 0; transform: translateX(-20px); }
+.animate-left.in-view { opacity: 1; transform: translateX(0); }
+.animate-right { opacity: 0; transform: translateX(20px); }
+.animate-right.in-view { opacity: 1; transform: translateX(0); }
+
+/* Button micro animation */
+.btn-animate { transition: transform 240ms var(--anim-easing), box-shadow 240ms var(--anim-easing); }
+.btn-animate:hover { transform: translateY(-3px); }
+
+/* Smooth fade-in for the floating offers button (added by script) */
+#bagverse-offer-fab { opacity: 0; transform: translateY(8px); transition: opacity 200ms var(--anim-easing), transform 200ms var(--anim-easing); }
+#bagverse-offer-fab.show { opacity: 1; transform: translateY(0); }

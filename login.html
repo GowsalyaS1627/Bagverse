@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Login | BagVerse</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#FF6F61",
+          "background-light": "#f8f8f6",
+          "background-dark": "#221d10",
+          "text-light": "#181611",
+          "text-dark": "#f8f8f6"
+        },
+        fontFamily: {
+          display: ["Manrope", "sans-serif"]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  .material-symbols-outlined {font-family: 'Material Symbols Outlined'; font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0,'opsz' 24;}
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-light font-display">
+<header class="sticky top-0 z-50 w-full bg-background-light/80 dark:bg-background-dark/80 border-b border-border-light dark:border-border-dark px-6 py-3">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <h2 class="text-lg font-bold">BagVerse</h2>
+    </div>
+    <nav class="hidden md:flex items-center gap-6">
+      <a href="index.html" class="text-sm font-medium hover:text-primary">Home</a>
+      <a href="product page.html" class="text-sm font-medium hover:text-primary">Shop</a>
+      <a href="about.html" class="text-sm font-medium hover:text-primary">About</a>
+      <a href="contact.html" class="text-sm font-medium hover:text-primary">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="min-h-[60vh] flex items-center justify-center py-20">
+  <div class="w-full max-w-md bg-white dark:bg-surface-dark rounded-lg shadow p-8">
+    <h1 class="text-2xl font-bold text-center mb-4">Sign in to your account</h1>
+    <p class="text-sm text-center text-neutral-600 mb-6">Welcome back! Enter your details to continue shopping.</p>
+    <form id="loginForm" class="space-y-4">
+      <div>
+        <label class="block text-sm font-medium mb-1">Email or mobile</label>
+        <input id="email" type="text" placeholder="you@example.com" class="w-full rounded-lg border border-neutral-200 p-3 focus:outline-none focus:ring-2 focus:ring-primary/50" />
+      </div>
+      <div>
+        <label class="block text-sm font-medium mb-1">Password</label>
+        <input id="password" type="password" placeholder="Enter your password" class="w-full rounded-lg border border-neutral-200 p-3 focus:outline-none focus:ring-2 focus:ring-primary/50" />
+      </div>
+      <div class="flex items-center justify-between text-sm">
+        <label class="flex items-center gap-2">
+          <input type="checkbox" class="form-checkbox" /> <span>Remember me</span>
+        </label>
+        <a href="contact.html" class="text-primary font-medium hover:underline">Forgot password?</a>
+      </div>
+      <div>
+        <button type="button" id="signInBtn" class="w-full bg-primary text-white rounded-lg py-3 font-semibold">Sign In</button>
+      </div>
+      <p class="text-center text-sm text-neutral-600">New here? <a class="text-primary font-medium hover:underline" href="contact.html">Contact us</a> to create an account.</p>
+    </form>
+    <div id="message" class="mt-4 text-sm text-center"></div>
+  </div>
+</main>
+<footer class="bg-subtle-light dark:bg-subtle-dark border-t border-border-light dark:border-border-dark py-6">
+  <div class="max-w-7xl mx-auto px-6 text-center text-sm text-neutral-600">
+    <p>Contact us: +91 98765 43210 | contact@bagverse.com</p>
+    <p class="mt-2">© 2025 BagVerse. All rights reserved.</p>
+  </div>
+</footer>
+<script>
+document.getElementById('signInBtn').addEventListener('click', function() {
+  const email = document.getElementById('email').value.trim();
+  const password = document.getElementById('password').value.trim();
+  const message = document.getElementById('message');
+  message.className = '';
+  if (!email || !password) {
+    message.textContent = 'Please enter both email and password.';
+    message.classList.add('text-red-500');
+    return;
+  }
+  // Basic simulated login
+  message.textContent = 'Signing in...';
+  message.classList.add('text-neutral-600');
+  setTimeout(() => {
+    message.textContent = 'Signed in successfully. Redirecting…';
+    message.className = 'text-green-600';
+    setTimeout(() => { window.location.href = 'index.html?loggedIn=true'; }, 700);
+  }, 700);
+});
+</script>
+<script src="assets/js/site-buttons.js"></script>
+<script src="assets/js/offer-popup.js"></script>
+</body>
+</html>
